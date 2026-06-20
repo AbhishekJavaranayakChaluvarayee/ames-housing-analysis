@@ -61,24 +61,24 @@ ames-housing-analysis/
 
 ## How to Run
 
-1. Make sure R is installed — download from [r-project.org](https://www.r-project.org/)
+1. Make sure R is installed - download from [r-project.org](https://www.r-project.org/)
 2. Clone this repository:
    ```bash
    git clone https://github.com/YOUR-USERNAME/ames-housing-analysis.git
    ```
 3. Open `ames_housing_analysis.R` in RStudio or VS Code
-4. Run the script — packages will install automatically on first run
+4. Run the script - packages will install automatically on first run
 
 ## Dependencies
 
 All packages are installed automatically by the script:
 
-- `modeldata` — dataset
-- `moments` — skewness and kurtosis
-- `fitdistrplus` — distribution fitting
-- `MASS` — statistical methods
-- `car` — VIF and regression diagnostics
-- `tidyverse` — data manipulation and plotting
+- `modeldata` - dataset
+- `moments` - skewness and kurtosis
+- `fitdistrplus` - distribution fitting
+- `MASS` - statistical methods
+- `car` - VIF and regression diagnostics
+- `tidyverse` - data manipulation and plotting
 
 ## Authors
 
