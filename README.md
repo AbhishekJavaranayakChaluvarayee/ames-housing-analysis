@@ -6,9 +6,9 @@ A comprehensive statistical analysis of residential property sales in Ames, Iowa
 
 This project applies a full statistical workflow to the Ames Housing dataset, covering:
 
-- **Distributional Analysis** — fitting Normal, Lognormal, and Gamma distributions to Sale Price and Living Area using Maximum Likelihood Estimation (MLE)
-- **Hypothesis Testing** — two-sample t-tests, one-way ANOVA, Chi-squared tests, and Kruskal-Wallis tests to identify significant predictors of sale price
-- **Regression Modelling** — multiple linear regression models evaluated on held-out test data, including a quadratic living area specification selected as the final model
+- **Distributional Analysis** - fitting Normal, Lognormal, and Gamma distributions to Sale Price and Living Area using Maximum Likelihood Estimation (MLE)
+- **Hypothesis Testing** - two-sample t-tests, one-way ANOVA, Chi-squared tests, and Kruskal-Wallis tests to identify significant predictors of sale price
+- **Regression Modelling** - multiple linear regression models evaluated on held-out test data, including a quadratic living area specification selected as the final model
 
 ## Dataset
 
