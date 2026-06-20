@@ -84,4 +84,4 @@ All packages are installed automatically by the script:
 
 Abhiram Gadikota, Abhishek Javranayaka Chaluvarayee, Md Reaz Uddin, Nischitha Ravi, Winona Fernandes
 
-*Cardiff University — MAT022 Final Project, January 2026*
+*Cardiff University - MAT022 Final Project, January 2026*
